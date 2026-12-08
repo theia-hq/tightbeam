@@ -2281,7 +2281,7 @@ dependencies = [
 [[package]]
 name = "nauthy"
 version = "0.11.0"
-source = "git+https://github.com/theia-hq/nauthy?rev=cb9e83728ac36ca43c73584f044c7347b5d01895#cb9e83728ac36ca43c73584f044c7347b5d01895"
+source = "git+https://github.com/theia-hq/nauthy?rev=eca045c10ee4df535651b2680feba1c2eb38c0da#eca045c10ee4df535651b2680feba1c2eb38c0da"
 dependencies = [
  "biscuit-auth",
  "data-encoding",
